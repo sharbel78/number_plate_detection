@@ -1,0 +1,7 @@
+path: /content/drive/MyDrive/Exam_mock_interview
+
+train: /content/drive/MyDrive/Exam_mock_interview/train/images
+val: /content/drive/MyDrive/Exam_mock_interview/test/images
+
+nc: 1
+names: ['license_plate']
